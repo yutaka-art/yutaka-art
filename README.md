@@ -39,8 +39,8 @@ Hi, I'm an Azure solution developer and DevOps engineer. 💻
 <details>
   <summary>:zap: Recent GitHub Activity</summary>
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#487](https://github.com/github-copilot-resources/copilot-metrics-viewer/issues/487) in [github-copilot-resources/copilot-metrics-viewer](https://github.com/github-copilot-resources/copilot-metrics-viewer)
-2. 🎉 Merged PR [#3](https://github.com/yutaka-art/slide/pull/3) in [yutaka-art/slide](https://github.com/yutaka-art/slide)
+1. 🎉 Merged PR [#6](https://github.com/yutaka-art/ado-iteration-cli/pull/6) in [yutaka-art/ado-iteration-cli](https://github.com/yutaka-art/ado-iteration-cli)
+2. 💪 Opened PR [#6](https://github.com/yutaka-art/ado-iteration-cli/pull/6) in [yutaka-art/ado-iteration-cli](https://github.com/yutaka-art/ado-iteration-cli)
 <!--END_SECTION:activity-->
 </details>
 ---
